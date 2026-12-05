@@ -54,9 +54,10 @@ const projects = [
   },
   {
     title: 'Medical Equipment Management Platform',
+    repository: 'https://github.com/e410bery/med_equip_exchange',
     image: '',
-    paper: '',
-    paperLabel: '',
+    paper: 'project_supps/MedEquip Exchange Demo.pdf',
+    paperLabel: 'Presentation (PDF)',
     description:
       'Developing a full-stack database platform for managing medical equipment across organizations, including inventory, purchases, manufacturers, maintenance records, certifications, orders, and fulfillment. The system uses Python and Flask for the backend, PostgreSQL for relational data management, and a web-based frontend, with parameterized SQL queries used to protect database operations from SQL injection.',
   },
