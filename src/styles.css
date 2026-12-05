@@ -60,7 +60,7 @@ h2 { font-size: clamp(2.2rem, 5vw, 4.5rem); }
 .project-images-row { grid-auto-flow: column; grid-template-columns: none; grid-auto-columns: minmax(0, 1fr); align-items: center; gap: 8px; }
 .project-image-item { display: block; min-width: 0; width: 100%; }
 .project-image { display: block; width: 100%; height: auto; border-radius: 6px; }
-.project-paper-link { display: inline-block; margin-top: 20px; color: #a83f68; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.project-paper-link { display: block; width: fit-content; margin-top: 20px; color: #a83f68; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .project-paper-link { padding: 0; border: 0; background: transparent; font-family: inherit; font-size: inherit; cursor: pointer; text-align: left; }
 .paper-dialog { width: min(1100px, 96vw); height: 92dvh; max-width: 96vw; max-height: 92dvh; padding: 0; border: 1px solid #efd9e1; border-radius: 12px; background: #fff7f9; color: #3f2631; }
 .paper-dialog::backdrop { background: rgba(63, 38, 49, .6); }
